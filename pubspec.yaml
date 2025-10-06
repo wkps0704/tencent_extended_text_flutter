@@ -1,0 +1,19 @@
+name: tencent_extended_text
+description: Extended official text to build special text like inline image or @somebody quickly,it also support custom background,custom over flow and custom selection toolbar and handles.
+version: 1.0.2+1
+homepage: https://www.tencentcloud.com/products/im?from=pub
+
+environment:
+  sdk: '>=2.19.0 <3.0.0'
+  flutter: ">=3.7.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  tencent_extended_text_library: ^1.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+
